@@ -1,0 +1,8 @@
+name: Publish Document
+account: rpubs
+server: rpubs.com
+bundleId:
+        https://api.rpubs.com/api/v1/document/116148/1f8c98cac6f44ab2b6a302949d02d514
+url:
+        http://rpubs.com/publish/claim/116148/87a1297306174911ae97bf8341a5b4f1
+when: 1444212954.57431
