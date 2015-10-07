@@ -1,0 +1,1 @@
+![](http://www.fairtree.com/images/sized/images/uploads/our_philosophy_banner-980x383.jpg)
