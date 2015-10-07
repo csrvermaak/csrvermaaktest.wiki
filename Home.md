@@ -7,6 +7,8 @@
 1. EQS to CSV
 2. ReturnEnrich
 3. FactorEnrich
+4. Weights
+
 
 
 
