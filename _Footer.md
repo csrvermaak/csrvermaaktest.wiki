@@ -1,0 +1,1 @@
+![FT Logo](http://www.fairtree.com/themes/site_themes/fairtree/images/5.jpg)
