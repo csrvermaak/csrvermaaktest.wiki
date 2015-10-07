@@ -4,7 +4,7 @@
 
 ### Code
 
-1. EQS to CSV
+1. [EQS to CSV](https://github.com/csrvermaak/csrvermaaktest/wiki/EQS-to-CSV)
 2. ReturnEnrich
 3. FactorEnrich
 4. Weights
