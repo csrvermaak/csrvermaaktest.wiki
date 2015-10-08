@@ -11,7 +11,7 @@
 
 [[images/example-image.jpg]]
 
-![Example Image](images/example-image.jpg)
+![images/example-image.jpg](Example Image)
 
 <script src="https://gist.github.com/csrvermaak/1a022afb7662316ccbf2.js"></script>
 
