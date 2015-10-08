@@ -9,6 +9,7 @@
 3. FactorEnrich
 4. Weights
 
+[[images/example-image.jpg]]
 
 ![Example Image](images/example-image.jpg)
 
